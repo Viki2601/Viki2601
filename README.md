@@ -45,55 +45,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC96E,100:6EE7F7&height=6&section=header" width="100%" />
 </p>
 
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h4>🌐 <a href="https://vishnu-lake.vercel.app">Personal Portfolio</a></h4>
-      Horizontal-scroll architecture driven by GSAP ScrollTrigger, Framer Motion & Lenis, with a custom <code>useRevealProgress</code> hook system.
-    </td>
-    <td width="50%">
-      <h4>🌲 <a href="https://verdana-three.vercel.app">Verdana</a></h4>
-      Nature retreat booking platform — WebGL water-ripple shader, fog parallax, Web Audio API, and a full forest-green/gold design system.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h4>🍳 <a href="https://homura-kitchen.vercel.app">Homura</a></h4>
-      3D kitchen visualization tool built with Three.js and React Three Fiber.
-    </td>
-    <td width="50%">
-      <h4>🗺️ <a href="https://map-viz-weld.vercel.app">Pathfinding Visualizer</a></h4>
-      Road network algorithm visualizer (Dijkstra, A*, BFS, DFS) in Next.js with Mapbox GL JS and a custom rAF animation loop.
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7F7,100:FF9AC4&height=6&section=header" width="100%" />
-</p>
-
 ### 📈 Contribution Activity & Stats
 
 <!-- Table layout is required here — GitHub's README sanitizer strips flex/display
      CSS, so a <table> is the only reliable way to force a single row. -->
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img width="100%" src="https://raw.githubusercontent.com/Viki2601/Viki2601/main/metrics.isocalendar.svg" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Viki2601&show_icons=true&theme=radical&hide_border=true&bg_color=1a1a2e&title_color=FF9AC4&icon_color=6EE7F7" />
-      <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Viki2601&layout=compact&theme=radical&hide_border=true&bg_color=1a1a2e&title_color=FF9AC4" />
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <em>"Bridging the gap between engineering rigour and pixel-perfect design."</em>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7F7,50:A18CD1,100:FF9A9E&height=150&section=footer&animation=fadeIn" />
+  <img width="53.5%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Viki2601&show_icons=true&theme=radical&hide_border=true&bg_color=1a1a2e&title_color=FF9AC4&icon_color=6EE7F7" alt="GitHub stats" />
+  <img width="44.5%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Viki2601&layout=compact&theme=radical&hide_border=true&bg_color=1a1a2e&title_color=FF9AC4" alt="Top languages" />
 </p>
